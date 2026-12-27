@@ -36,6 +36,9 @@ gui:
       - '⣇⣠ '
 
 git:
+  branchLogs:
+    - customLogCommand: git log --graph --color=always --abbrev-commit --decorate --date=relative --pretty=medium {{branchName}} --
+    - customLogCommand: ""
   diffRenderers:
     - command: delta --config $HOME/.config/delta/.gitconfig --paging=never --features='unified-view'
     - command: delta --config $HOME/.config/delta/.gitconfig --paging=never --features='split-view'
@@ -44,13 +47,3 @@ git:
 
 notARepository: skip
 promptToReturnFromSubprocess: false
-
-
-
-
-
-
-
-
-
-
